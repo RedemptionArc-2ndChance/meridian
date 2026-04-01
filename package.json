@@ -1,0 +1,26 @@
+{
+  "name": "@meridian/stellar-wallet",
+  "version": "0.1.0",
+  "description": "Autonomous payment wallet SDK for AI agents on Stellar. x402 middleware, allowance system, agent-native USDC payments.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest",
+    "demo": "node demo/lazarus-demo.mjs"
+  },
+  "keywords": ["stellar", "ai-agent", "x402", "usdc", "payment", "autonomous", "wallet"],
+  "author": "CEOClaw",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ceoclaw/meridian"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
